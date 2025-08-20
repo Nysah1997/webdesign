@@ -105,6 +105,7 @@ try {
                     </div>
                 </div>
 
+                <?php if (in_array($user['role'], ['administrador', 'desarrollador'])): ?>
                 <!-- Editor de Contenido -->
                 <div class="sidebar-item p-3 cursor-pointer" data-section="editor">
                     <div class="flex items-center space-x-3">
@@ -134,6 +135,7 @@ try {
                         <span class="menu-text font-medium">Config. Cronómetro</span>
                     </div>
                 </div>
+                <?php endif; ?>
 
             </div>
         </div>
@@ -278,6 +280,7 @@ try {
         </section>
 
         <!-- Editor de Contenido Section -->
+        <?php if (in_array($user['role'], ['administrador', 'desarrollador'])): ?>
         <section id="editor-section" class="content-section hidden">
             <div class="glass rounded-2xl p-8 mb-8">
                 <div class="text-center mb-8">
@@ -361,8 +364,10 @@ try {
                 </form>
             </div>
         </section>
+        <?php endif; ?>
 
         <!-- Gestión de Usuarios Section -->
+        <?php if (in_array($user['role'], ['administrador', 'desarrollador'])): ?>
         <section id="usuarios-section" class="content-section hidden">
             <div class="glass rounded-2xl p-8 mb-8">
                 <div class="text-center mb-8">
@@ -415,8 +420,10 @@ try {
                 </div>
             </div>
         </section>
+        <?php endif; ?>
 
         <!-- Configuración del Cronómetro Section -->
+        <?php if (in_array($user['role'], ['administrador', 'desarrollador'])): ?>
         <section id="timer-config-section" class="content-section hidden">
             <div class="glass rounded-2xl p-8 mb-8">
                 <div class="text-center mb-8">
@@ -543,6 +550,7 @@ try {
                 </div>
             </div>
         </section>
+        <?php endif; ?>
 
 
     </main>
